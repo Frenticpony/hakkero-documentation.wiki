@@ -5,8 +5,14 @@
 [Wait](#Wait)  
 [Jump](#Jump)  
 [JumpTimes](#JumpTimes)  
+NotifyEvent  
+PlaySE  
+NoOp  
 [Delete](#Delete)  
 ##### Render Instructions 
+SetRenderPriority  
+MirrorX  
+MirrorY  
 [Render_ChangePositionBezier](#Render_ChangePositionBezier)  
 [Render_SetRotation](#Render_SetRotation)  
 [Render_SetAngle](#Render_SetAngle)  
@@ -36,6 +42,10 @@
 [Move_ModifySpeedAtAngle](#Move_ModifySpeedAtAngle)  
 [Move_SetAngularVelocity](#Move_SetAngularVelocity)  
 [Move_SetMoveVector](#Move_SetMoveVector)  
+Move_BezierA  
+Move_BezierB  
+Move_BezierC  
+Move_BezierD  
 ## Usage Tips
 ### Object Lifetime
 Sprites created via script functions `CreateSpriteA1();` and `CreateSpriteA2();`, as well as the `CreateSprite();` instruction require their lifetime to be managed, usually with the script function `Obj_Delete();` or the `Delete();` instruction.  Ensure you are deleting each object you are creating!
